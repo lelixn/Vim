@@ -1,0 +1,46 @@
+VIM CHEATSHEET
+
+# Movement
+
+h - move left
+j - move down
+k - move up
+l - move right
+w - next word
+b - previous word
+0 - start of line
+$ - end of line
+gg - go to top
+G - go to bottom
+
+# Editing
+i - insert before cursor
+a - insert after cursor
+o - open new line below
+O - open new line above
+x - delete character
+dd - delete line
+yy - copy line
+p  - paste
+u  - undo
+Ctrl+r - redo
+
+# Searching
+/word  - search
+n      - next result
+N      - previous result
+
+# Saving & Quitting
+:w    - save
+:q    - quit
+:wq   - save & quit
+:q!   - quit without saving
+
+#Visual Mode
+v     - visual select
+y     - copy selection
+d     - delete selection
+
+#Replacing
+:%s/old/new/g - replace all
+cw - change word
